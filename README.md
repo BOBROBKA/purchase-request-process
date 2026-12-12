@@ -6,6 +6,7 @@
 - [Таблица полных вариантов процесса](students_process_variants.csv)
 - [Таблица наблюдаемых переходов](student_transitions.csv)
 - [Диаграмма процесса (PNG)](diagr_black.png)
+- [Отчет о выполнении работы (PDF)](Practice2.pdf)
 
 ![Схема восстановленного процесса закупки](diagr_black.png)
 
