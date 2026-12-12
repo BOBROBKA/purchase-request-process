@@ -2,7 +2,7 @@
 
 ## Файлы проекта
 
-- [Python notebook для анализа журнала](.ipynb)
+- [Python notebook для анализа журнала](main.ipynb)
 - [Таблица полных вариантов процесса](students_process_variants.csv)
 - [Таблица наблюдаемых переходов](student_transitions.csv)
 - [Диаграмма процесса (PNG)](diagr_black.png)
