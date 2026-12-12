@@ -5,9 +5,9 @@
 - [Python notebook для анализа журнала](.ipynb)
 - [Таблица полных вариантов процесса](students_process_variants.csv)
 - [Таблица наблюдаемых переходов](student_transitions.csv)
-- [Диаграмма процесса (PNG)](diagr_background.png)
+- [Диаграмма процесса (PNG)](diagr_black.png)
 
-![Схема восстановленного процесса закупки](diagr_background.png)
+![Схема восстановленного процесса закупки](diagr_black.png)
 
 ## 1. Цель работы
 
